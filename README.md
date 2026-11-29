@@ -96,48 +96,47 @@
 🕑︎ Time Zone: Asia/Kuala_Lumpur
 
 💬 Programming Languages: 
-Python                   18 hrs 34 mins      ██████████████░░░░░░░░░░░   56.45 % 
-SQL                      5 hrs 45 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.51 % 
-YAML                     2 hrs               ██░░░░░░░░░░░░░░░░░░░░░░░   06.10 % 
-Docker                   1 hr 43 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.23 % 
-Text                     1 hr 12 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.67 % 
+Python                   13 hrs              ████████████████░░░░░░░░░   65.00 % 
+SQL                      4 hrs 26 mins       ██████░░░░░░░░░░░░░░░░░░░   22.18 % 
+JavaScript               1 hr 4 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   05.40 % 
+Text                     29 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.43 % 
+Markdown                 13 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.14 % 
 
 🔥 Editors: 
-PyCharm                  15 hrs 35 mins      ████████████░░░░░░░░░░░░░   47.35 % 
-Copilot CLI              7 hrs 35 mins       ██████░░░░░░░░░░░░░░░░░░░   23.09 % 
-DataGrip                 5 hrs 34 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.95 % 
-Claude Code              4 hrs 8 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.61 % 
+PyCharm                  9 hrs 35 mins       ████████████░░░░░░░░░░░░░   47.90 % 
+DataGrip                 4 hrs 10 mins       █████░░░░░░░░░░░░░░░░░░░░   20.87 % 
+Claude Code              3 hrs 17 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.45 % 
+Copilot CLI              2 hrs 57 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.78 % 
 
 💻 Operating System: 
-Mac                      32 hrs 54 mins      █████████████████████████   100.00 % 
+Mac                      20 hrs              █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 17 hrs 17 mins (52.55%)
+⏱ AI Coding Time: 9 hrs 19 mins (46.6%)
 
-✍️ 2,854 lines written by AI, 2,833 lines written by hand (50.18% AI-written)
+✍️ 275 lines written by AI, 1,186 lines written by hand (18.82% AI-written)
 
-🔤 10,917,222 Input Tokens, 729,881 Output Tokens
+🔤 8,114,148 Input Tokens, 308,508 Output Tokens
 
-💵 $55.54 Estimated AI Cost This Week
+💵 $33.15 Estimated AI Cost This Week
 
-🧠 42 AI Sessions, 227 AI Prompts
+🧠 28 AI Sessions, 116 AI Prompts
 
-Sonnet                   2,356 lines         ███████████████████░░░░░░   75.46 % 
-Fable                    533 lines           ████░░░░░░░░░░░░░░░░░░░░░   17.07 % 
-Opus                     201 lines           ██░░░░░░░░░░░░░░░░░░░░░░░   06.44 % 
-Pycharm                  32 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   01.02 % 
+Sonnet                   273 lines           █████████████████████████   98.91 % 
+Pycharm                  3 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.09 % 
+Opus                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-⚖️ Balanced with AI — 50.18% of written lines came from AI
-📚 Verbose Prompter — average 1,955 characters per prompt
-🔁 Iterative Prompter — average 5 prompts per session
-🔍 Hands-On Reviewer — 78.84% of changed lines were hand-edited
+🧑‍💻 Mostly Hands-On — 18.82% of written lines came from AI
+📚 Verbose Prompter — average 3,491 characters per prompt
+🔁 Iterative Prompter — average 4 prompts per session
+🔍 Hands-On Reviewer — 98.43% of changed lines were hand-edited
 ```
 
 
- Last Updated on 22/11/2026 03:37:17 UTC
+ Last Updated on 29/11/2026 04:02:56 UTC
 <!--END_SECTION:waka-->
